@@ -1,5 +1,5 @@
 
-// ======= Book та User =======
+
 
 class User {
   constructor({ id, firstName, lastName, address }) {
@@ -59,7 +59,6 @@ class Book {
   }
 }
 
-// ======= Library для перевірки роботи =======
 
 class Library {
   constructor() {
@@ -87,8 +86,6 @@ class Library {
   }
 }
 
-// ======= Animal, Tiger, Wolf =======
-
 class Animal {
   constructor(name = 'Unnamed') {
     if (new.target === Animal) {
@@ -106,14 +103,14 @@ class Animal {
 
 class Tiger extends Animal {
   hunting() {
-    console.log(`${this.name} (тигр): тигр з'їсть тебе!`);
+    console.log(`${this.name} (тигр): тигр з'їсть тебе`);
   }
   growl() {
     console.log(`${this.name} (тигр): РРР-р-р!`);
   }
   huntingShowParent() {
     super.hunting();
-    console.log(`${this.name} (тигр): але я зроблю це по-своєму!`);
+    console.log(`${this.name} (тигр): але я зроблю це по-своєму`);
   }
 }
 
@@ -126,7 +123,7 @@ class Wolf extends Animal {
   }
 }
 
-// ======= Тести / Перевірка =======
+// Тести 
 
 const lib = new Library();
 
